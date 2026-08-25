@@ -1,0 +1,6 @@
+# DS4 image recipe — immutable fork commit used by dockerfile.6
+UPSTREAM=https://github.com/ISEEKYAN/verl.git
+MODE=pinned_commit
+COMMIT=cf1930fc9341fc2b33ed0faf8f5f6d8bdfd2190b
+PIP_INSTALL=pip install verl@git+https://github.com/ISEEKYAN/verl.git@cf1930fc9341fc2b33ed0faf8f5f6d8bdfd2190b
+NOTES=Build tooling only; dockerfile.6 copies the pinned verl package into the release image.
